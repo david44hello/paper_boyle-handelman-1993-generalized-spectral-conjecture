@@ -1,0 +1,113 @@
+\begin{tikzpicture}[
+  >=Latex,
+  font=\footnotesize,
+  every node/.style={inner sep=1.5pt}
+]
+  \definecolor{newFill}{RGB}{18,108,58}
+  \definecolor{newDraw}{RGB}{10,72,38}
+  \definecolor{tealCol}{RGB}{0,132,108}
+  \definecolor{blueCol}{RGB}{0,104,174}
+  \definecolor{amberCol}{RGB}{186,112,0}
+  \definecolor{forbDraw}{RGB}{188,36,36}
+  \definecolor{openFill}{RGB}{236,238,243}
+
+  \begin{scope}[shift={(3.35, 2.80)}]
+    \node[font=\footnotesize\bfseries] at (0, 2.95) {(a) Ordered reciprocal-plane pole shells ($s = 3$)};
+
+    \fill[openFill!80] (0,0) circle (2.42);
+    \fill[blueCol!10] (0,0) circle (2.06);
+    \fill[tealCol!10] (0,0) circle (1.62);
+    \fill[newFill!12] (0,0) circle (1.16);
+    \fill[white] (0,0) circle (0.72);
+
+    \draw[forbDraw, thick, dashed] (0,0) circle (2.42);
+    \draw[blueCol, thick] (0,0) circle (2.06);
+    \draw[tealCol, thick] (0,0) circle (1.62);
+    \draw[newDraw, thick] (0,0) circle (1.16);
+    \draw[newFill, thick] (0,0) circle (0.72);
+
+    \draw[gray!55, thin] (-2.85,0) -- (2.85,0);
+    \draw[gray!55, thin] (0,-2.62) -- (0,2.62);
+
+    \node[diamond, fill=newFill, draw=white, thin, inner sep=1.8pt] (lam1) at (0.72, 0) {};
+    \node[star, star points=5, star point ratio=2.2, fill=newDraw, draw=white, thin, inner sep=1.5pt] (mupt) at (1.16, 0) {};
+    \node[circle, fill=tealCol, draw=white, thin, inner sep=1.7pt] (d1pt) at (1.62, 0) {};
+    \node[circle, fill=blueCol, draw=white, thin, inner sep=1.7pt] (d2pt) at (2.06, 0) {};
+
+    \node[font=\fontsize{6.3}{7.2}\selectfont, text=newFill] at (0.24, 0.24) {$1/\lambda_1$};
+
+    \draw[<-, thin, newDraw] (mupt) -- (2.10, 1.72)
+      node[anchor=south west, font=\fontsize{6.3}{7.2}\selectfont, text=newDraw] {$1/\mu$};
+    \draw[<-, thin, tealCol] (d1pt) -- (2.56, 0.72)
+      node[anchor=west, font=\fontsize{6.3}{7.2}\selectfont, text=tealCol] {$1/\rho_{D_1}$};
+    \draw[<-, thin, blueCol] (d2pt) -- (2.56, -0.62)
+      node[anchor=west, font=\fontsize{6.3}{7.2}\selectfont, text=blueCol] {$1/\rho_{D_2}$};
+
+    \foreach \ang in {138, 222, 112, 248} {
+      \fill[forbDraw] (\ang:2.58) circle (1.8pt);
+    }
+    \fill[amberCol] (-2.74, 0) circle (2.2pt);
+    \node[font=\fontsize{6.2}{7.0}\selectfont, text=amberCol, anchor=north] at (-2.94, -0.18) {$-1/a'_i$};
+
+    \draw[<-, thin, forbDraw] (138:2.42) -- (-2.05, 2.22)
+      node[anchor=east, font=\fontsize{6.2}{7.1}\selectfont, text=forbDraw, align=right]
+      {$|t| = 1/\rho$\\[-1pt]roots of $q_1, q_2$};
+
+    \node[font=\fontsize{6.2}{7.2}\selectfont, text=black!80]
+      at (0, -2.92) {$1/\lambda_1 < 1/\mu < 1/\rho_{D_1} < 1/\rho_{D_2} < 1/\rho < 1/a'_i$};
+  \end{scope}
+
+  \begin{scope}[shift={(7.75, 0.45)}]
+    \node[font=\footnotesize\bfseries] at (4.15, 5.30) {(b) Smith Normal Form anatomy of $I - \widetilde{\mathcal{B}}(t)$};
+
+    \fill[newFill!12] (1.35, 3.30) rectangle (4.25, 4.82);
+    \draw[newDraw, thick] (1.35, 3.30) rectangle (4.25, 4.82);
+    \node[font=\fontsize{6.4}{7.3}\selectfont\bfseries, text=newDraw, align=center] at (2.80, 4.38)
+      {Lower-bidiagonal\\[-0.5pt]$(R{+}1)\times(R{+}1)$};
+    \node[font=\fontsize{5.5}{6.5}\selectfont, text=newDraw, align=center] at (2.80, 3.74)
+      {diagonal units\\[-0.5pt]$-t^{L-1}, -t^{k_1}, \dots, -t^{k_R}$};
+
+    \fill[tealCol!10] (1.35, 2.75) rectangle (4.25, 3.30);
+    \draw[tealCol!70, thin] (1.35, 2.75) rectangle (4.25, 3.30);
+    \node[font=\fontsize{6.0}{6.8}\selectfont, text=tealCol] at (2.80, 3.025) {$0 \;\cdots\; 0,\; 1{-}d_0$};
+
+    \fill[tealCol!14] (4.25, 0.55) rectangle (7.65, 2.75);
+    \draw[tealCol, thick] (4.25, 0.55) rectangle (7.65, 2.75);
+    \node[font=\fontsize{6.5}{7.3}\selectfont\bfseries, text=tealCol] at (5.95, 2.48) {Poincar\'e tail blocks};
+
+    \draw[tealCol!60, thin, dashed] (4.25, 1.54) -- (7.65, 1.54);
+    \draw[tealCol!60, thin, dashed] (5.95, 0.55) -- (5.95, 2.30);
+
+    \node[font=\fontsize{6.0}{7.0}\selectfont, text=black, align=center] at (5.10, 1.94)
+      {$1{-}D_1$\\[-0.5pt]{\color{tealCol}$q_1 \mid (1{-}D_1)$}};
+    \node[font=\fontsize{6.0}{7.0}\selectfont, text=black, align=center] at (6.80, 1.94)
+      {$-U_2$\\[-0.5pt]{\color{tealCol}$q_2 \mid U_2$}};
+    \node[font=\fontsize{6.0}{7.0}\selectfont, text=black, align=center] at (6.80, 1.04)
+      {$1{-}D_2$\\[-0.5pt]{\color{tealCol}$q_2 \mid (1{-}D_2)$}};
+    \node[font=\fontsize{6.4}{7.2}\selectfont, text=gray] at (5.10, 1.04) {$0$};
+
+    \fill[blueCol!10] (0.05, 0.55) rectangle (1.35, 4.82);
+    \draw[blueCol, thick] (0.05, 0.55) rectangle (1.35, 4.82);
+    \node[font=\fontsize{6.1}{7.0}\selectfont, text=blueCol] at (0.70, 4.42) {$1{-}a$};
+    \node[font=\fontsize{6.1}{7.0}\selectfont, text=blueCol] at (0.70, 3.74) {$-t v_r$};
+    \node[font=\fontsize{6.1}{7.0}\selectfont, text=blueCol] at (0.70, 3.025) {$-t v_0$};
+    \node[font=\fontsize{5.8}{6.8}\selectfont, text=blueCol, align=center] at (0.70, 1.94) {$-t v_{*,1}$\\[-0.5pt]($q_1 \mid v_{*,1}$)};
+    \node[font=\fontsize{5.8}{6.8}\selectfont, text=blueCol, align=center] at (0.70, 1.04) {$-t v_{*,2}$\\[-0.5pt]($q_2 \mid v_{*,2}$)};
+
+    \draw[gray!50, thin] (4.25, 2.75) rectangle (7.65, 4.82);
+    \node[font=\scriptsize, text=gray] at (5.95, 4.08) {$0$};
+    \fill[tealCol!18] (4.25, 2.75) rectangle (5.95, 3.30);
+    \draw[tealCol, thick] (4.25, 2.75) rectangle (5.95, 3.30);
+    \node[font=\fontsize{5.9}{6.7}\selectfont, text=tealCol] at (5.10, 3.025) {$-U_1$ ($q_1 \mid U_1$)};
+
+    \draw[gray!50, thin] (1.35, 0.55) rectangle (4.25, 2.75);
+    \node[font=\scriptsize, text=gray] at (2.80, 1.65) {$0$};
+
+    \draw[tealCol, thick, decorate, decoration={brace, amplitude=4pt}] (7.78, 3.30) -- (7.78, 0.55)
+      node[midway, right=5pt, font=\fontsize{6.1}{7.0}\selectfont\bfseries, text=tealCol, align=left] {$\mathcal{M}(t)$\\[-0.5pt]rows};
+
+    \draw[->, thick, newDraw] (0.45, 0.35) -- (0.45, -0.06) -- (7.55, -0.06)
+      node[midway, below=3pt, font=\fontsize{6.0}{7.0}\selectfont, text=newDraw]
+      {Clear units $\to I_{R+1} \oplus \mathcal{M}(t) \xrightarrow{\;\mathrm{SL}_2(K[t,t^{-1}])\;} \operatorname{diag}(1,\dots,1, q_1, \dots, q_s)$};
+  \end{scope}
+\end{tikzpicture}

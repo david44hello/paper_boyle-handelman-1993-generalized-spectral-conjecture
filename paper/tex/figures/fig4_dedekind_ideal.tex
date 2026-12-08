@@ -1,0 +1,73 @@
+\begin{tikzpicture}[
+  >=Latex,
+  font=\footnotesize,
+  every node/.style={inner sep=1.5pt}
+]
+  \definecolor{newFill}{RGB}{18,108,58}
+  \definecolor{newDraw}{RGB}{10,72,38}
+  \definecolor{tealFill}{RGB}{172,222,194}
+  \definecolor{blueCol}{RGB}{0,104,174}
+  \definecolor{amberDraw}{RGB}{182,106,0}
+
+  \begin{scope}[shift={(0.0, 0.0)}]
+    \node[font=\footnotesize\bfseries] at (3.20, 5.05) {(a) Explicit $3\times 3$ graph over $I = (2,\sqrt{10})$};
+
+    \node[circle, draw=newDraw, very thick, fill=tealFill!65, minimum size=23pt, font=\footnotesize\bfseries] (v1) at (3.20, 3.40) {$1$};
+    \node[circle, draw=blueCol, thick, fill=blueCol!14, minimum size=23pt, font=\footnotesize\bfseries] (v2) at (0.85, 1.78) {$2$};
+    \node[circle, draw=blueCol, thick, fill=blueCol!14, minimum size=23pt, font=\footnotesize\bfseries] (v3) at (5.55, 1.78) {$3$};
+
+    \draw[->, thick, newDraw] (v1) .. controls (2.55, 4.45) and (3.85, 4.45) .. (v1)
+      node[midway, above=2pt, font=\scriptsize, text=newDraw] {$2 \in I_+$};
+
+    \draw[->, thick, newDraw] (v1) to[bend right=20]
+      node[above left=2pt, font=\fontsize{6.4}{7.2}\selectfont, text=newDraw] {$16 - 5\sqrt{10}$} (v2);
+    \draw[->, thick, blueCol] (v2) to[bend right=20]
+      node[pos=0.38, below right=2pt, font=\fontsize{6.4}{7.2}\selectfont, text=blueCol] {$\sqrt{10}$} (v1);
+
+    \draw[->, thick, newDraw] (v1) to[bend left=20]
+      node[above right=2pt, font=\fontsize{6.4}{7.2}\selectfont, text=newDraw] {$2$} (v3);
+    \draw[->, thick, blueCol] (v3) to[bend left=20]
+      node[pos=0.38, below left=2pt, font=\fontsize{6.4}{7.2}\selectfont, text=blueCol] {$26 - 8\sqrt{10}$} (v1);
+
+    \node[font=\fontsize{6.2}{8.6}\selectfont, text=black!85, align=center, fill=tealFill!25, draw=newDraw!50, rounded corners=2pt, inner sep=5pt]
+      at (3.20, 0.56) {$(16 - 5\sqrt{10})\sqrt{10} + 2(26 - 8\sqrt{10}) = 2 \in \mathcal{P}_2(I_+)$\\[3pt]$\det(I - tA) = 1 - 2t - 2t^2$, primitive ($k_0 = 2$), zero weight-$1$ edges};
+  \end{scope}
+
+  \begin{scope}[shift={(7.80, 0.0)}]
+    \node[font=\footnotesize\bfseries] at (3.55, 5.05) {(b) Trace-zero $q(t) = 1 - 10t^2 - 4t^3 + 8t^4$ over $I$};
+
+    \draw[->, thick, gray!80] (0.15, 3.42) -- (6.95, 3.42) node[right, font=\scriptsize] {$\mathbb{R}$};
+    \foreach \xv/\xl in {-3/-3, -2/-2, -1/-1, 0/0, 1/1, 2/2, 3/3} {
+      \draw[gray!75] ({3.25 + 0.92*\xv}, 3.34) -- ({3.25 + 0.92*\xv}, 3.50);
+      \node[font=\fontsize{6.0}{6.8}\selectfont, below=2pt, text=gray!80!black] at ({3.25 + 0.92*\xv}, 3.34) {$\xl$};
+    }
+
+    \fill[blueCol] ({3.25 + 0.92*(-2.7321)}, 3.42) circle (2.8pt);
+    \fill[blueCol] ({3.25 + 0.92*(-1.2361)}, 3.42) circle (2.8pt);
+    \fill[blueCol] ({3.25 + 0.92*(0.7321)}, 3.42) circle (2.8pt);
+    \node[diamond, fill=newFill, draw=white, thin, inner sep=2.0pt] at ({3.25 + 0.92*(3.2361)}, 3.42) {};
+    \node[star, star points=5, star point ratio=2.2, fill=amberDraw, draw=white, thin, inner sep=2.0pt] at ({3.25 + 0.92*(2.3830)}, 3.42) {};
+
+    \node[font=\fontsize{5.8}{6.8}\selectfont, text=blueCol, above=4pt] at ({3.25 + 0.92*(-2.85)}, 3.48) {$\lambda_4{=}{-}1{-}\sqrt{3}$};
+    \node[font=\fontsize{5.8}{6.8}\selectfont, text=blueCol, above=4pt] at ({3.25 + 0.92*(-1.08)}, 3.48) {$\lambda_3{=}1{-}\sqrt{5}$};
+    \node[font=\fontsize{5.8}{6.8}\selectfont, text=blueCol, above=4pt] at ({3.25 + 0.92*(0.73)}, 3.48) {$\lambda_2{=}{-}1{+}\sqrt{3}$};
+    \node[font=\fontsize{5.9}{6.8}\selectfont, text=amberDraw, above=16pt] at ({3.25 + 0.92*(2.3830)}, 3.48) {$\mu \approx 2.383$};
+    \draw[->, thin, amberDraw] ({3.25 + 0.92*(2.3830)}, 3.96) -- ({3.25 + 0.92*(2.3830)}, 3.56);
+    \node[font=\fontsize{5.8}{6.8}\selectfont, text=newFill, above=4pt] at ({3.25 + 0.92*(3.42)}, 3.48) {$\lambda_1{=}1{+}\sqrt{5}$};
+
+    \node[font=\fontsize{6.1}{7.2}\selectfont, text=newDraw] at (3.55, 2.70)
+      {$q(1/\mu) \approx -0.809 < 0$,\quad $d_0(t) = 4t^2 + 4t^3$ ($u = 2 \in I_+$)};
+
+    \node[circle, draw=newDraw, thick, fill=tealFill!55, minimum size=20pt, font=\scriptsize\bfseries] (g1) at (1.75, 1.35) {$1$};
+    \node[circle, draw=amberDraw, thick, fill=amberDraw!15, minimum size=20pt, font=\scriptsize\bfseries] (g2) at (5.35, 1.35) {$2$};
+
+    \draw[->, thick, newDraw] (g1) .. controls (0.65, 1.85) and (0.65, 0.85) .. (g1)
+      node[midway, left=3pt, font=\fontsize{6.0}{8.4}\selectfont, align=right, text=newDraw] {$a(t) =$\\[1.5pt]$6t^2 + 16t^4$};
+    \draw[->, thick, amberDraw] (g2) .. controls (6.45, 1.85) and (6.45, 0.85) .. (g2)
+      node[midway, right=3pt, font=\fontsize{6.0}{8.4}\selectfont, align=left, text=amberDraw] {$d_0(t) =$\\[1.5pt]$4t^2 + 4t^3$};
+    \draw[->, thick, newDraw] (g1) to[bend left=18]
+      node[above=2pt, font=\fontsize{6.2}{7.1}\selectfont, text=newDraw] {$u t = 2t$ (length $1$, no unit edge)} (g2);
+    \draw[->, thick, blueCol] (g2) to[bend left=18]
+      node[below=2pt, font=\fontsize{6.2}{7.1}\selectfont, text=blueCol] {$t^4(12 + 32t + 32t^2) \in \sum \mathcal{P}_m(I_+) t^m$ ($L = 5$)} (g1);
+  \end{scope}
+\end{tikzpicture}
