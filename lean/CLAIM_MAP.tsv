@@ -1,0 +1,28 @@
+id	paper_ref	tex_lines	lean_declaration	palomar_flagship	status	notes
+C01	Theorem 1	130-133, 203-228	BoyleHandelmanGSC.theorem_1_cyclic_cokernel_gsc	yes	PROVED	Cyclic-cokernel Weak GSC (SE-R + Laurent cokernel iso) over dense unital R != Z, plus Strong GSC (SSE-K) and K-similarity of nonsingular parts over every subfield K <= R (general non-field SE->SSE lift via BS2016 Thm 1.1 & Dedekind SE=SSE via BH1993 Prop 2.4 cited in prose)
+C02	Lemma 3.1	235-254	BoyleHandelmanGSC.lemma_3_1_poincare	no	PROVED	Elementary Poincare positivity lemma over any subfield K <= R
+C03	Lemma 3.2	256-288	BoyleHandelmanGSC.lemma_3_2_prim_mult	no	PROVED	Primitive positive polynomial multiple with prescribed Perron root avoiding finite set F
+C04	Lemma A.1	713-765	BoyleHandelmanGSC.lemma_A_1_inductive_peeling	no	PROVED	Uniform-in-M principal-part, degree-bound, and terminal-positivity inductive peeling (Appendix A)
+C05	Theorem 2	138-141, 297-418	BoyleHandelmanGSC.theorem_2_derogatory_subfield_gsc	yes	PROVED	Derogatory Generalized Spectral Theorem over every subfield K <= R (repeated non-real & negative-real Jordan blocks)
+C06	Remark 3.3	420-423	BoyleHandelmanGSC.remark_3_3_singular_derog	no	PROVED	Singular matrices in Theorem 2 (SE-K and SSE-K to same primitive A)
+C07	Lemma 4.1	430-451	BoyleHandelmanGSC.lemma_4_1_vertex_replacement	no	PROVED	Primitive Smigoc-Soto vertex-replacement lemma (m >= 2, unconditional primitivity & exact K-similarity)
+C07b	Lemma 4.1 (m=1 sharpness)	450	BoyleHandelmanGSC.lemma_4_1_m_eq_one_sharpness	no	PROVED	Sharpness of m >= 2 in Lemma 4.1: substituting periodic [[0,1],[1,0]] into (1) is not primitive
+C08	Remark 4.2	453-456	BoyleHandelmanGSC.remark_4_2_subring_vertex	no	PROVED	Subring entry control in Lemma 4.1 over unital subring R (v_i^T u_i in R^x)
+C09	Proposition 4.3	458-469	BoyleHandelmanGSC.proposition_4_3_prepeel	no	PROVED	Pre-peeled spectral realization over dense unital R != Z with exact diagonal entries beta_1..beta_r
+C10	Theorem 3	147-155, 471-473	BoyleHandelmanGSC.theorem_3_prepeeled_derogatory_gsc	yes	PROVED	Pre-peeled derogatory GSC over every subfield K <= R
+C11	Corollary 4.4	485-492	BoyleHandelmanGSC.corollary_4_4_sharp_complex	no	PROVED	Sharp-boundary complex derogatory closure diag(lambda_1, R_{pi/2}, R_{pi/2}) for lambda_1 > 2 over Q(lambda_1)
+C12	Corollary 4.5	494-507	BoyleHandelmanGSC.corollary_4_5_laffey_meehan	no	PROVED	Constructive trace-zero Laffey-Meehan realizations over Z[1/2, gamma]_{>=0} for all gamma > 0
+C13	Corollary 4.6	510-521	BoyleHandelmanGSC.corollary_4_6_large_perron_derogatory	yes	PROVED	Universal large-Perron derogatory theorem over every subfield K <= R (arbitrary repeated positive real eigenvalues)
+C14	Section 4 remark	525	BoyleHandelmanGSC.remark_4_6_asymmetric_lag1	no	PROVED	Explicit 6x6 primitive lag-1 realization of diag(2*sqrt(3), R_{pi/2}, R_{pi/2}) below lambda_1 = 4
+C15	Proposition 4.7	527-537	BoyleHandelmanGSC.proposition_4_7_lag1_barrier	no	PROVED	Rotationally symmetric lag-1 impossibility barrier (lambda_1 >= 4 under R_rot-invariance)
+C16	Remark 4.8	539-548	BoyleHandelmanGSC.remark_4_8_uncovered_frontier	no	PROVED	Uncovered frontier prototypes B^(1) over R and B^(2) over Q satisfy (1)-(3) yet fail cyclic-block pre-peeling
+C17	Proposition 5.1	555-567	BoyleHandelmanGSC.proposition_5_1_graded_necessity	no	PROVED	Graded necessity e_m(Lambda) in R^m and 2*Z[sqrt(2)] counterexample t^2 - 2t - 2
+C18	Lemma 5.2	569-580	BoyleHandelmanGSC.lemma_5_2_posprod	no	PROVED	Dense positive-product decomposition R_+^m dense in (0, infty) and R_+^m = P_m(R_+)
+C19	Theorem 4(1)	174-178, 583	BoyleHandelmanGSC.theorem_4_1_discrete_subrings	no	PROVED	Discrete nonzero subrings = cZ (c >= 1), scaling equivalence to Z, and Mobius net trace necessity (Z-sufficiency via KOR2000 cited in prose)
+C20	Theorem 4(2)	179, 585	BoyleHandelmanGSC.theorem_4_2_principal_scaled_nonunital	yes	PROVED	Exact iff spectral characterization over principal scaled dense non-unital subrings uO
+C21	Theorem 4(3a)-(3b)	180-185, 587-608	BoyleHandelmanGSC.theorem_4_3_dense_nonunital_realization	yes	PROVED	Arbitrary dense non-unital subrings: (3a) positive-coefficient bouquet & (3b) Direct u-Divisible Denominator Criterion
+C22	Example 5.3	617-639	BoyleHandelmanGSC.example_5_3_dedekind_ideal	no	PROVED	Explicit realizations over non-principal Dedekind ideal I = (2, sqrt(10)) <= Z[sqrt(10)]
+C23	Example 6.1	646-649, 666-670	BoyleHandelmanGSC.example_6_1_laffey_meehan_cert	no	PROVED	Explicit D=247 rational primitive realization of B_{1/10} (nnz=457, k0=233, rank(A+2I)=244)
+C24	Example 6.2	651-654, 672-676	BoyleHandelmanGSC.example_6_2_complex_cert	no	PROVED	Explicit D=204 rational primitive realization of diag(21/10, R_{pi/2}, R_{pi/2}) (nnz=723, k0=97, rank(A^2+I)=200)
+C25	Open Problem 7.1	693-696		no	NOT COUNTED	Open Problem 7.1: positive-real frontier of Conjecture 4.11.1
+C26	Conjecture 7.2	700-703		no	NOT COUNTED	Conjecture 7.2: non-principal non-unital spectral conjecture

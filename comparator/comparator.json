@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BoyleHandelmanGSC.Paper.Statements",
+  "theorem_names": [
+    "BoyleHandelmanGSC.theorem_1_cyclic_cokernel_gsc",
+    "BoyleHandelmanGSC.lemma_3_1_poincare",
+    "BoyleHandelmanGSC.lemma_3_2_prim_mult",
+    "BoyleHandelmanGSC.lemma_A_1_inductive_peeling",
+    "BoyleHandelmanGSC.theorem_2_derogatory_subfield_gsc",
+    "BoyleHandelmanGSC.remark_3_3_singular_derog",
+    "BoyleHandelmanGSC.lemma_4_1_vertex_replacement",
+    "BoyleHandelmanGSC.lemma_4_1_m_eq_one_sharpness",
+    "BoyleHandelmanGSC.remark_4_2_subring_vertex",
+    "BoyleHandelmanGSC.proposition_4_3_prepeel",
+    "BoyleHandelmanGSC.theorem_3_prepeeled_derogatory_gsc",
+    "BoyleHandelmanGSC.corollary_4_4_sharp_complex",
+    "BoyleHandelmanGSC.corollary_4_5_laffey_meehan",
+    "BoyleHandelmanGSC.corollary_4_6_large_perron_derogatory",
+    "BoyleHandelmanGSC.remark_4_6_asymmetric_lag1",
+    "BoyleHandelmanGSC.proposition_4_7_lag1_barrier",
+    "BoyleHandelmanGSC.remark_4_8_uncovered_frontier",
+    "BoyleHandelmanGSC.proposition_5_1_graded_necessity",
+    "BoyleHandelmanGSC.lemma_5_2_posprod",
+    "BoyleHandelmanGSC.theorem_4_1_discrete_subrings",
+    "BoyleHandelmanGSC.theorem_4_2_principal_scaled_nonunital",
+    "BoyleHandelmanGSC.theorem_4_3_dense_nonunital_realization",
+    "BoyleHandelmanGSC.example_5_3_dedekind_ideal",
+    "BoyleHandelmanGSC.example_6_1_laffey_meehan_cert",
+    "BoyleHandelmanGSC.example_6_2_complex_cert"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
