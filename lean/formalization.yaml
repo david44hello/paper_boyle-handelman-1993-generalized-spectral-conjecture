@@ -26,9 +26,10 @@ project:
     (5) Theorem 4(2) (complete iff spectral characterization over every principal scaled dense
     non-unital subring uO of R); and
     (6) Theorem 4(3a)-(3b) (dense non-unital realizations via positive-coefficient bouquets and
-    the Direct u-Divisible Denominator Criterion — where 1/mu is the positive, simple, unique
-    minimum-modulus zero of 1 - d_0 with q_Lambda(1/mu) < 0 and nonnegative residual power series
-    alpha — including non-principal Dedekind ideals).
+    the Direct u-Divisible Denominator Criterion — using a primitive denominator polynomial d_0 of
+    degree at least 2 with zero constant and linear coefficients, where 1/mu is the positive,
+    simple, unique minimum-modulus zero of 1 - d_0 with q_Lambda(1/mu) < 0 and nonnegative
+    residual power series alpha — including non-principal Dedekind ideals).
     The companion library BoyleHandelmanGSC.Paper.Statements and 25-target comparator under
     comparator/ additionally prove and compare all 25 mapped claims of v1.13 unconditionally
     (including Lemmas 3.1-3.2, Appendix A Lemma A.1 uniform inductive peeling, Remark 3.3 singular
@@ -75,8 +76,8 @@ sources:
   id: 10.5281/zenodo.24970196
   type: paper
   location: https://doi.org/10.5281/zenodo.24970196
-  relationship: background
-  note: Companion Paper 1 (Concept Zenodo DOI 10.5281/zenodo.24970196, v1.15 DOI 10.5281/zenodo.24970197, Hexagon https://hexagonmath.org/2612.00795); its five-stage elementary construction (cycle peeling, Dickman-de Bruijn positivity, bidiagonal realization, subdivision) is self-contained inside BoyleHandelmanGSC.Companion and extended here to derogatory Jordan structures and non-unital subrings.
+  relationship: adapts
+  note: Companion Paper 1 (Concept Zenodo DOI 10.5281/zenodo.24970196, v1.15 DOI 10.5281/zenodo.24970197, Hexagon https://hexagonmath.org/2612.00795). This Lean development directly implements Companion Paper 1's five-stage elementary cycle-peeling construction (cycle peeling, Dickman-de Bruijn positivity, bidiagonal realization, subdivision) in BoyleHandelmanGSC.Companion and invokes it directly in Theorem 1, then extends it to cyclic-cokernel shift equivalence, derogatory Jordan structures (Theorems 2-3, Corollary 4.6), and dense non-unital subrings (Theorem 4).
 - title: "Algebraic Shift Equivalence and Primitive Matrices"
   authors:
   - Mike Boyle
@@ -231,7 +232,7 @@ alignment:
     lean: BoyleHandelmanGSC.Registry.theorem_3_prepeeled_derogatory_gsc
     module: RegistryChallenge
     status: proved
-    note: "Proved 100% unconditionally for every subfield K : Subfield ℝ and every B with nonsingular part B_ns K-similar to a direct sum Bs 0 (+) ... (+) Bs r where Bs 0 is K-cyclic containing the Perron root lam_1, each Bs i.succ is realized in the left Perron kernel of an irreducible K_>=0-block at beta_i in (0, lam_1), and the pre-peeled traces tr((Bs 0)^m) - sum beta_i^m satisfy Condition (3): existence of a primitive K_>=0-matrix A with IsNonsingularPart B_ns A, IsShiftEquiv, and IsStrongShiftEquiv."
+    note: "Proved 100% unconditionally for every subfield K : Subfield ℝ and every B with nonsingular part B_ns K-similar to a direct sum Bs 0 (+) ... (+) Bs r where the full spectrum of B_ns satisfies strict Perron dominance (the positive Perron eigenvalue lam_1 strictly dominates every other eigenvalue of the full nonsingular part B_ns in modulus), Bs 0 is K-cyclic containing lam_1, each Bs i.succ is realized in the left Perron kernel of an irreducible K_>=0-block at beta_i in (0, lam_1), and the pre-peeled traces tr((Bs 0)^m) - sum beta_i^m satisfy Condition (3): existence of a primitive K_>=0-matrix A with IsNonsingularPart B_ns A, IsShiftEquiv, and IsStrongShiftEquiv."
   - source: "Corollary 4.6: Universal large-Perron derogatory theorem over every subfield K <= R"
     lean: BoyleHandelmanGSC.Registry.corollary_4_6_large_perron_derogatory
     module: RegistryChallenge
@@ -246,4 +247,4 @@ alignment:
     lean: BoyleHandelmanGSC.Registry.theorem_4_3_dense_nonunital_realization
     module: RegistryChallenge
     status: proved
-    note: "Proved 100% unconditionally for every dense non-unital subring R : NonUnitalRealSubring and every nonempty tuple Λ of nonzero complex numbers: (3a) realization from any primitive positive-coefficient bouquet with c_m in R_+^m; and (3b) realization from GradedCoeffs R Λ together with any u in R_+ and primitive denominator polynomial d_0 whose nonzero coefficients satisfy d_{0,j} in u R_+^{j-1}, where 1/mu is the positive, simple, unique minimum-modulus zero of 1 - d_0, q_Λ(1/mu) < 0, and the residual power series alpha = 1 - q_Λ/(1 - d_0) has nonnegative coefficients."
+    note: "Proved 100% unconditionally for every dense non-unital subring R : NonUnitalRealSubring and every nonempty tuple Λ of nonzero complex numbers: (3a) realization from any primitive positive-coefficient bouquet with c_m in R_+^m; and (3b) realization from GradedCoeffs R Λ together with any u in R_+ and primitive denominator polynomial d_0 of degree at least two (natDegree >= 2) with zero constant and linear coefficients (d_{0,0} = d_{0,1} = 0), positive leading coefficient, and nonzero coefficients d_{0,j} in u R_+^{j-1} (2 <= j <= deg d_0), where 1/mu is the positive, simple, unique minimum-modulus zero of 1 - d_0, q_Λ(1/mu) < 0, and the residual power series alpha = 1 - q_Λ/(1 - d_0) has nonnegative coefficients."
