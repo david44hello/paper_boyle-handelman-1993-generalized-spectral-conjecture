@@ -23,10 +23,10 @@ non-real and negative-real Jordan blocks* (Zenodo Concept DOI `10.5281/zenodo.24
 verified by `lake comparator` against `RegistrySolution.lean` (`BoyleHandelmanGSC` library):
 
 1. `theorem_1_cyclic_cokernel_gsc` (Theorem 1): Cyclic-cokernel Weak GSC (`SE-R` and Laurent
-   cokernel isomorphism) over every dense unital subring `R ≠ ℤ`, plus Strong GSC (`SSE-K`) and
-   `K`-similarity of nonsingular parts over every subfield `K ⊆ ℝ`. (General non-field `SE-R` to
-   `SSE-R` lifting via Boyle--Schmieding 2016 Thm. 1.1 and Dedekind-domain `SE-R = SSE-R` via
-   Boyle--Handelman 1993 Prop. 2.4 are external-literature deductions in the paper, not axioms here.)
+   cokernel isomorphism) over every dense unital subring `R ≠ ℤ`; when `R` is a subfield `K ⊆ ℝ`
+   and the input matrix is over `K`, Strong GSC (`SSE-K`) and `K`-similarity of nonsingular
+   parts. (General non-field `SE-R` to `SSE-R` lifting via Boyle--Schmieding 2016 Thm. 1.1 and
+   Dedekind-domain `SE-R = SSE-R` via Boyle--Handelman 1993 Prop. 2.4 are external deductions.)
 2. `theorem_2_derogatory_subfield_gsc` (Theorem 2): Derogatory Generalized Spectral Theorem over
    every subfield `K ⊆ ℝ` whenever all repeated-block eigenvalues are negative real or non-real.
 3. `theorem_3_prepeeled_derogatory_gsc` (Theorem 3): Pre-peeled derogatory GSC over every subfield
@@ -397,9 +397,9 @@ over any dense subring `R \subset \mathbb{R}`:
 `\gcd\{m : c_m > 0\} = 1`, then `\Lambda` is realized by a primitive matrix over `R_{\ge 0}`;
 (b) (Direct `u`-Divisible Denominator Criterion) if `e_m(\Lambda) \in R^m` and there exist
 `u \in R_+` and primitive `d_0(t) = \sum_{j=2}^D d_{0,j} t^j` (`D \ge 2`, `d_{0,D} > 0`,
-`d_{0,j} \in u R_+^{j-1} \cup \{0\}`) whose unique simple minimum-modulus root `1/\mu > 0`
-satisfies `q_\Lambda(1/\mu) < 0` and `q_\Lambda(t)/(1 - d_0(t)) = 1 - \sum_{n=1}^\infty \alpha_n t^n`
-with `\alpha_n \ge 0`, then `\Lambda` is realized by a primitive matrix over `R_{\ge 0}`. -/
+`d_{0,j} \in u R_+^{j-1} \cup \{0\}`) where `1/\mu > 0` is the positive, simple, unique
+minimum-modulus zero of `1 - d_0(t)` with `q_\Lambda(1/\mu) < 0` and
+`q_\Lambda(t)/(1 - d_0(t)) = 1 - \sum_{n=1}^\infty \alpha_n t^n` (`\alpha_n \ge 0`), then `\Lambda` is realized over `R_{\ge 0}`. -/
 theorem theorem_4_3_dense_nonunital_realization (R : NonUnitalRealSubring)
     (hR : IsDenseNonUnitalSubring R)
     {k : ℕ} (Λ : Fin k → ℂ) (hk : 1 ≤ k) (h_nz : ∀ j : Fin k, Λ j ≠ 0) :
