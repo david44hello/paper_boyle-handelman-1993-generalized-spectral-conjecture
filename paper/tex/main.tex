@@ -40,17 +40,32 @@
 \DeclareMathOperator{\rank}{rank}
 \DeclareMathOperator{\Poly}{Poly}
 
-\title{\vspace{-1.8em}\textbf{The Boyle--Handelman (1993) generalized spectral conjecture holds over subfields for repeated non-real and negative-real Jordan blocks}}
+\title{\vspace{-2.8em}\textbf{The Boyle--Handelman (1993) generalized spectral conjecture holds over subfields for repeated non-real and negative-real Jordan blocks}}
 \author{Dave Goel}
-\date{First version: December 7, 2026.\quad This version (1.13): December 8, 2026.}
+\date{}
 
+\usepackage{xurl}
+\urlstyle{same}
 \begin{document}
 \maketitle
-\vspace{-1.2em}
+\thispagestyle{empty}
+\enlargethispage{26pt}
+\vspace{-26pt}
+\begin{center}
+\small \href{https://doi.org/10.5281/zenodo.24970313}{First version: December 7, 2026.}\footnotemark[1]\quad This version: December 20, 2026.
+\end{center}
+\vspace{-10pt}
 
 \begin{abstract}
-The Boyle--Handelman (1993) generalized spectral conjecture asks which matrices over a real subring are shift equivalent---or, over a subfield, have nonsingular parts similar---to a primitive nonnegative matrix of unrestricted dimension. Boyle and Handelman settled all-real spectra over the reals in 1993, leaving mixed spectra with repeated Jordan blocks---including all repeated non-real complex blocks---open even over the reals. Over every real subfield, we prove the conjecture whenever every eigenvalue with multiple Jordan blocks is negative real or non-real complex, and over every dense unital subring we settle all matrices with cyclic shift-equivalence module. Primitive block substitution further realizes repeated positive real blocks whenever the Perron root exceeds the sum of their minimal Perron thresholds. Over subrings without a multiplicative identity, we prove that each elementary symmetric function of the nonzero eigenvalues lies in the corresponding power of the ring, characterize spectra over discrete and principal scaled subrings, and construct primitive realizations over a non-principal Dedekind ideal.
+The Boyle--Handelman (1993) generalized spectral conjecture asks which matrices over a real subring are shift equivalent---or, over a subfield, have nonsingular parts similar---to a primitive nonnegative matrix of unrestricted dimension. Boyle and Handelman settled all-real spectra over the reals in 1993, leaving mixed spectra with repeated Jordan blocks---including all repeated non-real complex blocks---open even over the reals. Over every real subfield, we prove the conjecture whenever every eigenvalue with multiple Jordan blocks is negative real or non-real complex, and over every dense unital subring we settle all matrices with cyclic shift-equivalence module. Primitive block substitution further realizes repeated positive real blocks whenever the Perron root exceeds the sum of their minimal Perron thresholds. Over subrings without a multiplicative identity, we prove that each elementary symmetric function of the nonzero eigenvalues lies in the corresponding power of the ring, characterize spectra over discrete and principal scaled subrings, and construct primitive realizations over a non-principal Dedekind ideal. These results are verified in Lean.\footnotemark[2]
 \end{abstract}
+\footnotetext[1]{\raggedright Public chronology (all times UTC; \href{https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-08, 10:10 UTC} --- v1.13 / first public Zenodo release (dated December 7, 2026 ET; Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.24970313}{doi:10.5281/zenodo.24970313} (latest at \href{https://doi.org/10.5281/zenodo.24970312}{doi:10.5281/zenodo.24970312}).
+\item \textbf{2026-12-20, 19:16 UTC} --- v2 (this version; Zenodo draft reserved; Lean~4 formalization at GitHub tag \texttt{v2.03}, mathematics unchanged): Zenodo \href{https://doi.org/10.5281/zenodo.25460811}{doi:10.5281/zenodo.25460811} and GitHub \url{https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v2}
+\end{itemize}}
+\footnotetext[2]{\raggedright These results are verified in Lean 4 using only Lean's three standard axioms, checked with lake comparator using nanoda 0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000063&version=1} (covering six selected targets on tag \texttt{v2.03}: Theorems~1--3, Corollary~4.6, and Theorem~4(2)--(3)). Lean source: \url{https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v2.03/lean} Details: All 25 mapped declarations on tag \texttt{v2.03} (including the discrete case of Theorem~4(1), Proposition~5.1, Example~5.3, and the exact rational matrix certificates of Examples~6.1--6.2) were checked with lake comparator using standalone nanoda 0.4.32 and proved unconditionally from Lean's three standard axioms with zero custom axioms. In Theorem~1, shift equivalence and the cyclic Laurent cokernel result are proved over dense unital subrings, while strong shift equivalence to the same matrix and similarity of nonsingular parts are proved over subfields; the Boyle--Schmieding nonfield lift to some primitive matrix~\cite{BoyleSchmieding2016} and the Dedekind-domain coincidence~\cite{BoyleHandelman1993} are cited consequences from the literature rather than proved in Lean. In Theorem~4(1), the reduction to scaled integer realization and necessary conditions are proved in Lean, while integer sufficiency is cited separately from Kim--Ormes--Roush~\cite{KimOrmesRoush2000}. Open Problem~7.1 and Conjecture~7.2 remain open.}
+\setcounter{footnote}{2}
 
 \vspace*{-0.6em}
 \section{Introduction}
