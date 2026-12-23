@@ -1,34 +1,29 @@
 # The Boyle–Handelman (1993) generalized spectral conjecture holds over subfields for repeated non-real and negative-real Jordan blocks
 
 **Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Current Version:** v2 (December 20, 2026; mathematics and companion supplementary files unchanged from v1.13)  
-**First Version:** v1.13 (December 7, 2026 ET / December 8, 2026, 10:10 UTC)  
-**Preprint (Zenodo, latest version):** [https://doi.org/10.5281/zenodo.24970312](https://doi.org/10.5281/zenodo.24970312)  
-**Preprint (Zenodo, v2):** [https://doi.org/10.5281/zenodo.25460811](https://doi.org/10.5281/zenodo.25460811)  
-**Preprint (Zenodo, v1.13):** [https://doi.org/10.5281/zenodo.24970313](https://doi.org/10.5281/zenodo.24970313)  
-**Lean 4 Formalization (tag `v2.03`):** [https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v2.03/lean](https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v2.03/lean)  
-**Palomar Registration (6 selected targets on `v2.03`):** [https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000063&version=1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000063&version=1)  
-**Cryptographic Timestamps:** [https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/main/timestamps](https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/main/timestamps)
+**Version:** v3  
+**Permanent record:** https://mathpreprints.org/QBLNR.MIBRN  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25550724  
+**Hexagon Math:** https://hexagonmath.org/2612.00797  
+**Preprint (Zenodo, all versions):** https://doi.org/10.5281/zenodo.24970312  
+**Cryptographic Timestamps:** https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/main/timestamps
 
 ## Overview
 
-This repository accompanies the preprint *The Boyle–Handelman (1993) generalized spectral conjecture holds over subfields for repeated non-real and negative-real Jordan blocks* (v2, December 20, 2026; mathematics unchanged from v1.13), Paper 2 of 2 alongside the companion preprint *The Boyle–Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1*.
+This repository accompanies the preprint *The Boyle–Handelman (1993) generalized spectral conjecture holds over subfields for repeated non-real and negative-real Jordan blocks* (v3), Paper 2 of 2 alongside the companion preprint *The Boyle–Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1*.
 
 - Resolves the Boyle–Handelman (1993) Generalized Spectral Conjecture over every real subfield K of R whenever every eigenvalue with multiple Jordan blocks is negative real or non-real complex (Theorem 2).
 - Resolves both the Weak and Strong Generalized Spectral Conjecture for every matrix with cyclic shift-equivalence module over every dense unital subring R != Z of the real numbers (Theorem 1).
 - Establishes primitive vertex replacement and pre-peeled realizations reaching sharp complex trace boundaries and large-Perron repeated positive real Jordan blocks (Theorem 3, Section 4), alongside a proved rotationally symmetric lag-1 barrier.
 - Establishes graded coefficient necessity e_m(Lambda) in R^m over non-unital subrings (1 not in R), full characterizations for discrete and principal scaled subrings, and explicit primitive realizations over the non-principal Dedekind ideal (2, sqrt(10)) in Z[sqrt(10)] (Theorem 4, Section 5).
 
-## Lean 4 Formalization
+## Lean 4 Verification
 
-These results are verified in Lean 4 using only Lean's three standard axioms, checked with `lake comparator` using `nanoda 0.4.32`, and registered on Palomar at [PALOMAR-2026-12-11-000063 (v1)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000063&version=1) (covering 6 selected targets on tag `v2.03`: Theorems 1–3, Corollary 4.6, and Theorem 4(2)–(3)).
-
-- **Lean source (tag `v2.03`):** [tree/v2.03/lean](https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v2.03/lean)
-- **Scope details:** All 25 mapped declarations on tag `v2.03` (including the discrete case of Theorem 4(1), Proposition 5.1, Example 5.3, and the exact rational matrix certificates of Examples 6.1–6.2) were checked with `lake comparator` using standalone `nanoda 0.4.32` and proved unconditionally from Lean's three standard axioms with zero custom axioms. In Theorem 1, shift equivalence and the cyclic Laurent cokernel result are proved over dense unital subrings, while strong shift equivalence to the same matrix and similarity of nonsingular parts are proved over subfields; the Boyle–Schmieding nonfield lift to some primitive matrix and the Dedekind-domain coincidence are cited consequences from the literature rather than proved in Lean. In Theorem 4(1), the reduction to scaled integer realization and necessary conditions are proved in Lean, while integer sufficiency is cited separately from Kim–Ormes–Roush (2000). Open Problem 7.1 and Conjecture 7.2 remain open.
+Lean 4 source: https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v2.03/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry `PALOMAR-2026-12-11-000063` v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000063&version=1 registers 6 selected statements, covering Theorems 1–3, Corollary 4.6, and parts (2)–(3) of Theorem 4, on tag https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v2.03/lean ). All 25 checked statements (Theorem 1 on shift equivalence and cyclic Laurent cokernel over dense unital subrings and strong shift equivalence and similarity of nonsingular parts over subfields, Theorems 2 and 3, parts (1)–(3) of Theorem 4 with discrete reduction and necessity in (1), Lemmas 3.1–3.2, 4.1, 5.2, and A.1, Propositions 4.3, 4.7, and 5.1, Corollaries 4.4–4.6, Remarks 3.3, 4.2, 4.6, and 4.8, and Examples 5.3 and 6.1–6.2) are proved unconditionally using only Lean's three standard axioms. The Boyle–Schmieding nonfield lift and Dedekind-domain coincidence in Theorem 1, integer sufficiency in Theorem 4(1), the nonprincipality and Dedekind status of the ideal in Example 5.3, Open Problem 7.1, and Conjecture 7.2 are not formalized in Lean.
 
 ## Contents
 
-- `paper/Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture.pdf` — Preprint (v2, 28 pages, 4 figures; mathematics unchanged from v1.13).
+- `paper/Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture.pdf` — Preprint (v3, 28 pages, 4 figures).
 - `paper/tex/main.tex` and `paper/tex/figures/` — LaTeX source and TikZ figures.
 - `supplementary/` — Exact rational matrices and standalone exact-arithmetic verifier for Examples 6.1 and 6.2 (unchanged from v1.13):
   - `supplementary/verify_examples_6_1_6_2.py`
