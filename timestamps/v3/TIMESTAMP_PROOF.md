@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 03:36:41 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `6cc7d55b981b4512996016c862b3f9a359bdf529364008b5e0a27005740a8fb7`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 03:36:40 UTC** (signed by DigiCert, serial `0xCD0B32789360B8C783B3B6B4DAA0F6ED`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 03:36 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981270 at 2026-12-23 03:56:44 UTC** (block hash `00000000000000000001ebf01f7dd0538ecbb0bcbcbde857f33f7096a5a278e3`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `6cc7d55b981b4512996016c862b3f9a359bdf529364008b5e0a27005740a8fb7`) at **`2026-12-23 03:36:40 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture_v3_frozen.pdf.tsr` certifies `Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture_v3_frozen.pdf` (SHA-256 `14b5f7996e79f903ff15df20e55dacb8915b7de7f1856fd17f081ea12a3470f7`) at **`2026-12-23 03:36:40 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6cc7d55b981b4512996016c862b3f9a359bdf529364008b5e0a27005740a8fb7`) — **Pending Bitcoin confirmation — submitted 2026-12-23 03:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture_v3_frozen.pdf.ots` certifies `Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture_v3_frozen.pdf` (SHA-256 `14b5f7996e79f903ff15df20e55dacb8915b7de7f1856fd17f081ea12a3470f7`) — **Pending Bitcoin confirmation — submitted 2026-12-23 03:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6cc7d55b981b4512996016c862b3f9a359bdf529364008b5e0a27005740a8fb7`) — **Confirmed in Bitcoin block #981270 at `2026-12-23 03:56:44 UTC`** (block `00000000000000000001ebf01f7dd0538ecbb0bcbcbde857f33f7096a5a278e3`).
+- **OpenTimestamps (`.ots`):** `Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture_v3_frozen.pdf.ots` certifies `Goel_Boyle_Handelman_1993_Generalized_Spectral_Conjecture_v3_frozen.pdf` (SHA-256 `14b5f7996e79f903ff15df20e55dacb8915b7de7f1856fd17f081ea12a3470f7`) — **Confirmed in Bitcoin block #981270 at `2026-12-23 03:56:44 UTC`** (block `00000000000000000001ebf01f7dd0538ecbb0bcbcbde857f33f7096a5a278e3`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25550724
