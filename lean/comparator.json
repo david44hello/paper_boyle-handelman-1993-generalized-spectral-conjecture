@@ -1,0 +1,18 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "BoyleHandelmanGSC.Registry.theorem_1_cyclic_cokernel_gsc",
+    "BoyleHandelmanGSC.Registry.theorem_2_derogatory_subfield_gsc",
+    "BoyleHandelmanGSC.Registry.theorem_3_prepeeled_derogatory_gsc",
+    "BoyleHandelmanGSC.Registry.corollary_4_6_large_perron_derogatory",
+    "BoyleHandelmanGSC.Registry.theorem_4_2_principal_scaled_nonunital",
+    "BoyleHandelmanGSC.Registry.theorem_4_3_dense_nonunital_realization"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

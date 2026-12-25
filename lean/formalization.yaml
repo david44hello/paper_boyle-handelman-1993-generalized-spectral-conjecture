@@ -1,0 +1,250 @@
+version: v0.4
+project:
+  name: "The Boyle-Handelman (1993) generalized spectral conjecture holds over subfields for repeated non-real and negative-real Jordan blocks"
+  description: >-
+    The self-contained Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 432 lines,
+    module mode, pure term-mode definitions with zero tactic proof blocks and 6 deliberate sorry
+    placeholders as statement-side Comparator scaffolding, zero external hypotheses) directly
+    compares 6 flagship 100%-unconditional main theorems against lean/RegistrySolution.lean in
+    Lean 4 (v4.35.0) from Lean's three standard kernel axioms alone (propext, Classical.choice,
+    Quot.sound), with zero custom axioms, zero native_decide, zero maxHeartbeats overrides, and
+    zero sorry anywhere in lean/BoyleHandelmanGSC/ or lean/RegistrySolution.lean:
+    (1) Theorem 1 (cyclic-cokernel Weak GSC over every dense unital subring R of the reals with
+    R != Z via shift equivalence and Laurent cokernel isomorphism; when the coefficient ring R is
+    a subfield K of the reals and the input matrix is over K, Strong GSC / SSE-K and K-similarity
+    of nonsingular parts; general non-field SE-R to SSE-R lifting via Boyle-Schmieding 2016
+    Thm. 1.1 and Dedekind-domain SE-R = SSE-R via Boyle-Handelman 1993 Prop. 2.4 are
+    external-literature deductions in the paper, not axioms here);
+    (2) Theorem 2 (Derogatory Generalized Spectral Theorem over every subfield K of R for
+    nonsingular matrices whose non-top reciprocal invariant factors have no positive real roots,
+    resolving the Boyle-Handelman 1993 Generalized Spectral Conjecture for arbitrary repeated
+    non-real complex and negative-real Jordan blocks);
+    (3) Theorem 3 (pre-peeled derogatory GSC over every subfield K of R combining cyclic host
+    realizations with Smigoc-Soto vertex replacement);
+    (4) Corollary 4.6 (universal large-Perron derogatory theorem over every subfield K of R
+    covering arbitrary repeated positive real eigenvalues and arbitrary Jordan block sizes);
+    (5) Theorem 4(2) (complete iff spectral characterization over every principal scaled dense
+    non-unital subring uO of R); and
+    (6) Theorem 4(3a)-(3b) (dense non-unital realizations via positive-coefficient bouquets and
+    the Direct u-Divisible Denominator Criterion — using a primitive denominator polynomial d_0 of
+    degree at least 2 with zero constant and linear coefficients, where 1/mu is the positive,
+    simple, unique minimum-modulus zero of 1 - d_0 with q_Lambda(1/mu) < 0 and nonnegative
+    residual power series alpha — including non-principal Dedekind ideals).
+    The companion library BoyleHandelmanGSC.Paper.Statements and 25-target comparator under
+    comparator/ additionally prove and compare all 25 mapped claims of v1.13 unconditionally
+    (including Lemmas 3.1-3.2, Appendix A Lemma A.1 uniform inductive peeling, Remark 3.3 singular
+    derogatory extension, Lemma 4.1 primitive vertex replacement and m = 1 sharpness, Remark 4.2
+    subring vertex control, Proposition 4.3 pre-peeled spectral realization, Corollaries 4.4-4.5
+    sharp complex and trace-zero Laffey-Meehan realizations, Section 4 asymmetric 6x6 lag-1
+    example, Proposition 4.7 rotationally symmetric lag-1 barrier, Remark 4.8 uncovered frontier
+    prototypes, Proposition 5.1 graded necessity and 2Z[sqrt(2)] counterexample, Lemma 5.2 dense
+    positive-product decomposition, Theorem 4(1) discrete subring classification, scaling reduction
+    to Z, and Mobius net trace necessity (where Z-sufficiency cites Kim-Ormes-Roush 2000 as
+    external literature), Example 5.3 realizations over the non-principal Dedekind ideal (2, sqrt(10)),
+    and Section 6 exact rational matrix certificates Examples 6.1 D = 247 and 6.2 D = 204 via
+    pure Lean kernel arithmetic).
+  authors:
+  - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+  - Dave Goel
+classification:
+  arxiv:
+  - math.DS
+  - math.SP
+  - math.RA
+  - math.AC
+  msc2020:
+  - "15B48"
+  - "37B10"
+  - "15A18"
+  - "15A29"
+  - "15A21"
+  - "13F05"
+sources:
+- title: "The Boyle-Handelman (1993) generalized spectral conjecture holds over subfields for repeated non-real and negative-real Jordan blocks"
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.24970312
+  type: paper
+  location: https://doi.org/10.5281/zenodo.24970312
+  relationship: formalizes
+  note: Concept Zenodo DOI resolving to the formalized v1.13 release (version DOI 10.5281/zenodo.24970313, Hexagon https://hexagonmath.org/2612.00797, 27 pp.; source repository https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture).
+- title: "The Boyle-Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1"
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.24970196
+  type: paper
+  location: https://doi.org/10.5281/zenodo.24970196
+  relationship: adapts
+  note: Companion Paper 1 (Concept Zenodo DOI 10.5281/zenodo.24970196, v1.15 DOI 10.5281/zenodo.24970197, Hexagon https://hexagonmath.org/2612.00795). This Lean development directly implements Companion Paper 1's five-stage elementary cycle-peeling construction (cycle peeling, Dickman-de Bruijn positivity, bidiagonal realization, subdivision) in BoyleHandelmanGSC.Companion and invokes it directly in Theorem 1, then extends it to cyclic-cokernel shift equivalence, derogatory Jordan structures (Theorems 2-3, Corollary 4.6), and dense non-unital subrings (Theorem 4).
+- title: "Algebraic Shift Equivalence and Primitive Matrices"
+  authors:
+  - Mike Boyle
+  - David Handelman
+  id: 10.2307/2154341
+  type: paper
+  relationship: background
+  note: Poses the Boyle-Handelman (1993) Generalized Spectral Conjecture (GSC) for shift equivalence and strong shift equivalence over unital subrings of R and proves SE = SSE over Dedekind domains.
+- title: "The Spectra of Nonnegative Matrices Via Symbolic Dynamics"
+  authors:
+  - Mike Boyle
+  - David Handelman
+  id: 10.2307/2944339
+  type: paper
+  relationship: background
+  note: Introduces the Boyle-Handelman spectral conjecture and proves the real case R = R.
+- title: "Strong shift equivalence and the Generalized Spectral Conjecture for nonnegative matrices"
+  authors:
+  - Mike Boyle
+  - Scott Schmieding
+  id: 10.1016/j.laa.2015.06.004
+  type: paper
+  relationship: background
+  note: Establishes strong shift equivalence lifting and frames the Generalized Spectral Conjecture for nonnegative matrices over subrings.
+- title: "Symbolic dynamics and the stable algebra of matrices"
+  authors:
+  - Mike Boyle
+  - Scott Schmieding
+  id: https://arxiv.org/abs/2006.01051
+  type: paper
+  location: https://arxiv.org/abs/2006.01051
+  relationship: background
+  note: Survey framing the Boyle-Handelman Generalized Spectral Conjecture as Conjecture 4.11.1.
+- title: "The spectra of nonnegative integer matrices via formal power series"
+  authors:
+  - Ki Hang Kim
+  - Nicholas S. Ormes
+  - Fred W. Roush
+  id: 10.1090/S0894-0347-00-00342-8
+  type: paper
+  relationship: background
+  note: Resolves the integer case R = Z of the Boyle-Handelman spectral conjecture; cited in Theorem 4(1) prose for sufficiency over Z (not duplicated in Lean).
+- title: "A characterization of trace zero nonnegative 5x5 matrices"
+  authors:
+  - Thomas J. Laffey
+  - Eleanor Meehan
+  id: 10.1016/S0024-3795(99)00099-3
+  type: paper
+  relationship: background
+  note: Classical trace-zero 5x5 NIEP family constructively realized over Z[1/2, gamma]_{>=0} for all gamma > 0 by Corollary 4.5 and explicitly at gamma = 1/10 (D = 247) by Example 6.1.
+- title: "The inverse eigenvalue problem for nonnegative matrices"
+  authors:
+  - Helena Smigoc
+  id: 10.1016/j.laa.2004.03.036
+  type: paper
+  relationship: background
+  note: Vertex-replacement construction strengthened to unconditional primitivity (m >= 2) and exact K-similarity in Lemma 4.1 and Remark 4.2.
+status:
+  scope: >-
+    The self-contained Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 432 lines,
+    module mode, pure term-mode definitions with zero tactic proof blocks and 6 deliberate sorry
+    placeholders as statement-side Comparator scaffolding, namespace BoyleHandelmanGSC.Registry)
+    compares 6 flagship 100%-unconditional main theorems of the v1.13 paper (Theorem 1 cyclic-cokernel
+    GSC, Theorem 2 derogatory subfield GSC, Theorem 3 pre-peeled derogatory GSC, Corollary 4.6
+    universal large-Perron derogatory theorem, Theorem 4(2) principal scaled non-unital subrings,
+    and Theorem 4(3a)-(3b) dense non-unital realizations) directly against lean/RegistrySolution.lean
+    in Lean 4.35.0 using only Lean's three standard kernel axioms (propext, Classical.choice,
+    Quot.sound), with zero custom axioms, zero external mathematical Prop hypotheses, zero
+    native_decide, zero maxHeartbeats overrides, and zero sorry anywhere in lean/BoyleHandelmanGSC/
+    or lean/RegistrySolution.lean. The companion library BoyleHandelmanGSC.Paper.Statements and
+    25-target comparator under comparator/ additionally prove and compare all 25 mapped claims of
+    the v1.13 paper unconditionally (Concept Zenodo DOI 10.5281/zenodo.24970312, version DOI
+    10.5281/zenodo.24970313, Hexagon 2612.00797, 27 pp.). Explicitly NOT formalized in Lean:
+    Open Problem 7.1, Conjecture 7.2, the published Kim-Ormes-Roush (2000) sufficiency over Z
+    and Boyle-Schmieding (2016) / Boyle-Handelman (1993) SE-to-SSE lifts over non-field rings
+    (cited in prose), historical introduction, figures, and bibliography.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction, Google Gemini sessions authored the Lean 4 formalization,
+      proof modules, and audit scripts; separate Google Gemini sessions with strictly partitioned
+      authoring and verification roles independently audited definitions and statements against
+      the paper, ran cold builds, multi-kernel replay, and comparator verification, and performed
+      an independent final reading review.
+fidelity:
+  divergences: >-
+    All 6 compared targets in lean/RegistryChallenge.lean and all 25 mapped declarations in
+    BoyleHandelmanGSC.Paper.Statements match the printed statements of v1.13 directly with zero
+    external mathematical hypotheses. Three representation details are documented explicitly:
+    (1) Unital subrings R of R with R != Z are encoded as (R : Subring ℝ) with (hR : R ≠ ⊥),
+    and subfields K of R as (K : Subfield ℝ) with K.toSubring for subring-level shift equivalence;
+    general non-field SE-to-SSE lifts (Boyle-Schmieding 2016 Theorem 1.1, Boyle-Handelman 1993
+    Proposition 2.4) and integer sufficiency (Kim-Ormes-Roush 2000) are cited in prose rather than
+    duplicated in Lean.
+    (2) Nonzero spectrum counting algebraic multiplicity is encoded algebraically via
+    HasNonzeroSpectrum A Λ, and reciprocal invariant factors of nonsingular B over K via
+    HasReciprocalInvariantFactors B qs (GL(K[t])-equivalence of I - t B to diag(1,...,1, q_1,...,q_s)
+    with q_i(0) = 1, deg q_i >= 1, and q_1 | ... | q_s).
+    (3) Non-unital subrings R of R are encoded via the custom structure NonUnitalRealSubring
+    (carrier containing 0 and closed under addition, negation, and multiplication) with explicit
+    graded ring-power membership ringPow R m and positive product semigroup posProdSemigroup R m.
+    Representation details are further documented in lean/WHAT_TO_READ.md, lean/AUDIT_NOTES.md,
+    and lean/PROOF_STEPS.tsv.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Google Gemini
+  notes: >-
+    Independent verifier audited definitions and all 25 statements against v1.13 before proving
+    (zero drift confirmed on final commit via FROZEN_STATEMENTS_SHA256SUMS 6/6 OK and 0 type
+    changes across all 25 statements) and verified a cold checkout in Lean 4.35.0:
+    cold single-threaded (-j1) whole-library build and scripts/check.sh passed (~26m44s cold,
+    3,111/3,109 jobs, 0 errors, 0 warnings, peak RSS 3.73 GiB, default 200k heartbeats, 0
+    set_option/maxHeartbeats overrides, clean working tree, AUDIT.md exact match across 25
+    mapped + 2 unmapped rows); PrintAxioms.lean and an independent 31-declaration probe (25
+    BoyleHandelmanGSC.Paper + 6 BoyleHandelmanGSC.Registry) confirmed strictly [propext,
+    Classical.choice, Quot.sound]; whole-library scripts/kernel_replay.sh passed 6/6 bundled
+    export checkers plus standalone nanoda 0.4.32 = 7/7 whole-library acceptances on one
+    595,737,359-byte export (SHA-256 829e0d5d..., 1,226 requested constants + deps = 58,331
+    records, 0 missing; leanchecker 35/35 leaf modules in 561s / 4.5 GB, leanchecker
+    --from-export 418s, leanchecker-paranoid 511s, lean4lean 58,328 in 552s, bundled nanoda
+    60,387 in 261s, con-leche --verified 58,331 in 725s, con-ron --verified 58,331 in 207s,
+    standalone nanoda 0.4.32 60,387 in 4m21s / 1.65 GiB); sandboxed lake comparator passed all
+    configurations and a mutated-definition negative control: lean/comparator.json (6 flagship
+    targets: standard 6m34s, external nanoda 0.4.32 8m43s, single-shot --paranoid all 6 kernels
+    [Lean paranoid, lean4lean 54,969, bundled nanoda, con-leche/con-ron 54,972 --verified, Lean
+    default], plus mutated IsPrimitive negative control rejected exit 1) and
+    comparator/comparator.json (all 25 mapped targets: standard 12m45s, external nanoda 0.4.32
+    19m00s, plus all 5 bundled --paranoid kernels [Lean paranoid, lean4lean 57,922, bundled
+    nanoda, con-leche/con-ron 57,925 --verified --jobs=1, Lean default]).
+alignment:
+  namespace: BoyleHandelmanGSC.Registry
+  statements:
+  - source: "Theorem 1: Cyclic-cokernel Weak and Strong Generalized Spectral Conjecture"
+    lean: BoyleHandelmanGSC.Registry.theorem_1_cyclic_cokernel_gsc
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally for every unital subring R : Subring ℝ with R ≠ ⊥, every matrix B over R with cyclic Laurent cokernel (HasCyclicLaurentCoker B) and nonzero spectrum Λ satisfying SatisfiesBH R Λ: existence of a primitive R_>=0-matrix A with nonzero spectrum Λ, shift-equivalent to B over R (IsShiftEquiv R) with isomorphic Laurent cokernel, and whenever R = K.toSubring for a subfield K of R, strong shift equivalence (IsStrongShiftEquiv R) and K-similarity of nonsingular parts (NonsingularPartsSimilar)."
+  - source: "Theorem 2: Derogatory Generalized Spectral Theorem over every subfield K <= R"
+    lean: BoyleHandelmanGSC.Registry.theorem_2_derogatory_subfield_gsc
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally for every subfield K : Subfield ℝ, every nonsingular B : Matrix (Fin k) (Fin k) K (1 <= k, IsUnit B.det) with nonzero spectrum Λ satisfying SatisfiesBH K.toSubring Λ and reciprocal invariant factors qs : Fin s -> Polynomial K whose non-top factors qs i (i + 1 < s) have no positive real roots: existence of a primitive K_>=0-matrix A with IsNonsingularPart B A, IsShiftEquiv K.toSubring, and IsStrongShiftEquiv K.toSubring."
+  - source: "Theorem 3: Pre-peeled derogatory Generalized Spectral Theorem over every subfield K <= R"
+    lean: BoyleHandelmanGSC.Registry.theorem_3_prepeeled_derogatory_gsc
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally for every subfield K : Subfield ℝ and every B with nonsingular part B_ns K-similar to a direct sum Bs 0 (+) ... (+) Bs r where the full spectrum of B_ns satisfies strict Perron dominance (the positive Perron eigenvalue lam_1 strictly dominates every other eigenvalue of the full nonsingular part B_ns in modulus), Bs 0 is K-cyclic containing lam_1, each Bs i.succ is realized in the left Perron kernel of an irreducible K_>=0-block at beta_i in (0, lam_1), and the pre-peeled traces tr((Bs 0)^m) - sum beta_i^m satisfy Condition (3): existence of a primitive K_>=0-matrix A with IsNonsingularPart B_ns A, IsShiftEquiv, and IsStrongShiftEquiv."
+  - source: "Corollary 4.6: Universal large-Perron derogatory theorem over every subfield K <= R"
+    lean: BoyleHandelmanGSC.Registry.corollary_4_6_large_perron_derogatory
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally for every subfield K : Subfield ℝ and every B with nonsingular part B_ns K-similar to diag(lam_1) (+) C where C decomposes into K-cyclic blocks Bs i and sum_i minPerronThreshold (Bs i) < lam_1 (covering arbitrary repeated positive real eigenvalues and arbitrary Jordan block sizes): existence of a primitive K_>=0-matrix A with IsNonsingularPart B_ns A, IsShiftEquiv, and IsStrongShiftEquiv."
+  - source: "Theorem 4(2): Principal scaled dense non-unital subrings R = uO"
+    lean: BoyleHandelmanGSC.Registry.theorem_4_2_principal_scaled_nonunital
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally for every dense unital subring O : Subring ℝ (O ≠ ⊥), every u > 0 in O, and every nonempty tuple Λ of nonzero complex numbers: existence of a primitive matrix A over (uO)_>=0 with HasNonzeroSpectrum A Λ holds if and only if SatisfiesPerron Λ, GradedCoeffs (scaledSubring O u) Λ, and SatisfiesTrace Λ."
+  - source: "Theorem 4(3a)-(3b): Arbitrary dense non-unital subrings (positive bouquets and Direct u-Divisible Denominator Criterion)"
+    lean: BoyleHandelmanGSC.Registry.theorem_4_3_dense_nonunital_realization
+    module: RegistryChallenge
+    status: proved
+    note: "Proved 100% unconditionally for every dense non-unital subring R : NonUnitalRealSubring and every nonempty tuple Λ of nonzero complex numbers: (3a) realization from any primitive positive-coefficient bouquet with c_m in R_+^m; and (3b) realization from GradedCoeffs R Λ together with any u in R_+ and primitive denominator polynomial d_0 of degree at least two (natDegree >= 2) with zero constant and linear coefficients (d_{0,0} = d_{0,1} = 0), positive leading coefficient, and nonzero coefficients d_{0,j} in u R_+^{j-1} (2 <= j <= deg d_0), where 1/mu is the positive, simple, unique minimum-modulus zero of 1 - d_0, q_Λ(1/mu) < 0, and the residual power series alpha = 1 - q_Λ/(1 - d_0) has nonnegative coefficients."

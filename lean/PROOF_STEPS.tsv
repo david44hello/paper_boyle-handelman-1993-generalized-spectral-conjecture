@@ -1,0 +1,26 @@
+claim_id	paper_ref	lean_declaration	proof_module	key_dependencies
+C01	Theorem 1	BoyleHandelmanGSC.theorem_1_cyclic_cokernel_gsc	BoyleHandelmanGSC.Proofs.CyclicGSC	ShiftEquiv; Companion.{DenseRing,CyclePeeling,Positivity,Bidiag,Subdivision,PerronFrobenius}
+C02	Lemma 3.1	BoyleHandelmanGSC.lemma_3_1_poincare	BoyleHandelmanGSC.Proofs.PoincareMult	BoyleHandelmanGSC.Defs.Basic
+C03	Lemma 3.2	BoyleHandelmanGSC.lemma_3_2_prim_mult	BoyleHandelmanGSC.Proofs.PoincareMult	lemma_3_1_poincare_proved; Companion.DenseRing
+C04	Lemma A.1	BoyleHandelmanGSC.lemma_A_1_inductive_peeling	BoyleHandelmanGSC.Proofs.InductivePeelingMain	InductivePeeling; Companion.{Bidiag,Positivity}
+C05	Theorem 2	BoyleHandelmanGSC.theorem_2_derogatory_subfield_gsc	BoyleHandelmanGSC.Proofs.DerogatoryGSC	PoincareMult; InductivePeelingMain; DerogatorySNF; PolySubdiv; CyclicGSC; ShiftEquiv
+C06	Remark 3.3	BoyleHandelmanGSC.remark_3_3_singular_derog	BoyleHandelmanGSC.Proofs.DerogatoryGSC	theorem_2_derogatory_subfield_gsc_proved; ShiftEquiv
+C07	Lemma 4.1	BoyleHandelmanGSC.lemma_4_1_vertex_replacement	BoyleHandelmanGSC.Proofs.VertexReplace	Companion.PerronFrobenius
+C07b	Lemma 4.1 (m=1 sharpness)	BoyleHandelmanGSC.lemma_4_1_m_eq_one_sharpness	BoyleHandelmanGSC.Proofs.VertexReplace	BoyleHandelmanGSC.Defs.Basic
+C08	Remark 4.2	BoyleHandelmanGSC.remark_4_2_subring_vertex	BoyleHandelmanGSC.Proofs.VertexReplace	lemma_4_1_vertex_replacement_proved
+C09	Proposition 4.3	BoyleHandelmanGSC.proposition_4_3_prepeel	BoyleHandelmanGSC.Proofs.PrePeelCore	Companion.{DenseRing,CyclePeeling,Positivity,Bidiag,Subdivision,PerronFrobenius}
+C10	Theorem 3	BoyleHandelmanGSC.theorem_3_prepeeled_derogatory_gsc	BoyleHandelmanGSC.Proofs.PrePeel	PrePeelCore; PrePeelAlg; VertexReplace; ShiftEquiv
+C11	Corollary 4.4	BoyleHandelmanGSC.corollary_4_4_sharp_complex	BoyleHandelmanGSC.Proofs.PrePeel	theorem_3_prepeeled_derogatory_gsc_proved; PrePeelAlg
+C12	Corollary 4.5	BoyleHandelmanGSC.corollary_4_5_laffey_meehan	BoyleHandelmanGSC.Proofs.PrePeel	PrePeelCore; PrePeelAlg; VertexReplace
+C13	Corollary 4.6	BoyleHandelmanGSC.corollary_4_6_large_perron_derogatory	BoyleHandelmanGSC.Proofs.PrePeel	theorem_3_prepeeled_derogatory_gsc_proved; PrePeelAlg
+C14	Section 4 remark	BoyleHandelmanGSC.remark_4_6_asymmetric_lag1	BoyleHandelmanGSC.Proofs.VertexReplace	Companion.PerronFrobenius
+C15	Proposition 4.7	BoyleHandelmanGSC.proposition_4_7_lag1_barrier	BoyleHandelmanGSC.Proofs.VertexReplace	Companion.PerronFrobenius
+C16	Remark 4.8	BoyleHandelmanGSC.remark_4_8_uncovered_frontier	BoyleHandelmanGSC.Proofs.VertexReplace	Companion.PerronFrobenius
+C17	Proposition 5.1	BoyleHandelmanGSC.proposition_5_1_graded_necessity	BoyleHandelmanGSC.Proofs.NonUnital	Companion.PerronFrobenius
+C18	Lemma 5.2	BoyleHandelmanGSC.lemma_5_2_posprod	BoyleHandelmanGSC.Proofs.NonUnital	BoyleHandelmanGSC.Defs.Basic
+C19	Theorem 4(1)	BoyleHandelmanGSC.theorem_4_1_discrete_subrings	BoyleHandelmanGSC.Proofs.NonUnital	proposition_5_1_graded_necessity_proved; Companion.PerronFrobenius
+C20	Theorem 4(2)	BoyleHandelmanGSC.theorem_4_2_principal_scaled_nonunital	BoyleHandelmanGSC.Proofs.NonUnital	Companion.{DenseRing,CyclePeeling,Positivity,Bidiag,Subdivision,PerronFrobenius}
+C21	Theorem 4(3a)-(3b)	BoyleHandelmanGSC.theorem_4_3_dense_nonunital_realization	BoyleHandelmanGSC.Proofs.NonUnital	lemma_5_2_posprod_proved; Companion.{Bidiag,Subdivision,PerronFrobenius}
+C22	Example 5.3	BoyleHandelmanGSC.example_5_3_dedekind_ideal	BoyleHandelmanGSC.Proofs.NonUnital	theorem_4_3_dense_nonunital_realization_proved; Companion.PerronFrobenius
+C23	Example 6.1	BoyleHandelmanGSC.example_6_1_laffey_meehan_cert	BoyleHandelmanGSC.Proofs.ExamplesCert	ExamplesData; ExamplesSubdiv; ExamplesRank; ExamplesSpec; ExamplesDecide; VertexReplace
+C24	Example 6.2	BoyleHandelmanGSC.example_6_2_complex_cert	BoyleHandelmanGSC.Proofs.ExamplesCert	ExamplesData; ExamplesSubdiv; ExamplesRank; ExamplesSpec; ExamplesDecide; VertexReplace
